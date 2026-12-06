@@ -15,7 +15,7 @@
         <div class="card-button">Åbn Oversigt →</div>
       </a>
 
-      <a href="biking_stats.php" class="app-card">
+      <a href="bikeStat.php" class="app-card">
         <div>
           <div class="card-icon">📊</div>
           <div class="card-title">Statistik & Grafer</div>
@@ -37,7 +37,7 @@
         <div class="card-button">Opret Tur →</div>
       </a>
 
-      <a href="biking_maintenance.php" class="app-card">
+      <a href="bikeBill.php" class="app-card">
         <div>
           <div class="card-icon">🔧</div>
           <div class="card-title">Vedligehold & Batteri</div>
