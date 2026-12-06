@@ -26,7 +26,7 @@
         <div class="card-button">Se Statistik →</div>
       </a>
 
-      <a href="biking_add.php" class="app-card">
+      <a href="" class="app-card">
         <div>
           <div class="card-icon">➕</div>
           <div class="card-title">Registrer Ny Tur</div>
