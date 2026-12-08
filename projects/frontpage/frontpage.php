@@ -11,6 +11,7 @@
   <?php
     include "style.php";
     include "content.php";
+    include "db.php";
   ?>
 
 </html>
