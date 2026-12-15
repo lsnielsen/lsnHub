@@ -26,6 +26,17 @@
         <div class="card-button">Se Statistik →</div>
       </a>
 
+       <a href="bikeExpenses.php" class="app-card">
+         <div>
+           <div class="card-icon">💰</div>
+           <div class="card-title">Udgifter & Vedligehold</div>
+           <div class="card-description">
+             Hold styr på købspris, reparationer, punkteringer og samlede omkostninger til din elcykel.
+           </div>
+         </div>
+         <div class="card-button">Se Udgifter →</div>
+      </a>
+
       <a href="" class="app-card">
         <div>
           <div class="card-icon">➕</div>
