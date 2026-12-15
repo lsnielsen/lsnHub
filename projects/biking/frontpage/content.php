@@ -48,7 +48,7 @@
         <div class="card-button">Opret Tur →</div>
       </a>
 
-      <a href="bikeBill.php" class="app-card">
+      <a href="" class="app-card">
         <div>
           <div class="card-icon">🔧</div>
           <div class="card-title">Vedligehold & Batteri</div>
